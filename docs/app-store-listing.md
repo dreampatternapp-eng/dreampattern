@@ -158,3 +158,13 @@ App Privacy label: add **Identifiers → Device ID** (App Functionality, not lin
 Screenshot: add "A dream image" after the AI reading.
 
 Review notes, add: "Dream images: open any saved dream and tap 'Visualize this dream'. The first image is free per device; after that it is Premium (up to 30 a month). Safeguards for guideline 1.2: users cannot upload photos, so no real person can be depicted; our server first rewrites the dream with Anthropic's model into a scene description with no names, real people, text, nudity or graphic violence, and only that description is sent to Google's Gemini image model with its safety filters set to block sexual content at the lowest threshold. Every image is labeled 'AI-generated', can be reported to us from the Report button (email to support@dreampattern.app) and removed. Images are stored only on the device and are never shared with other users."
+
+## Next version (1.1.1 or later): keyword swap (Rob approved 2026-12-02)
+
+ASO weekly 2026-12-01 read the 1.1.0 change: only 3 of 14 tracked generic keywords rank (#170-190). "ai dream" search is owned by AI art generators and "nightmare" by games, so those words bring the wrong searchers. Enter this on the next version page in App Store Connect (keywords are version metadata, no code change needed). Name and subtitle stay as in 1.1.0.
+
+| Field | Live (1.1.0) | Next version (approved) | Length |
+|---|---|---|---|
+| Keywords (100) | ai,dictionary,diary,lucid,sleep,symbols,recurring,nightmare,analysis,tracker,interpreter,decode | dictionary,diary,lucid,sleep,symbols,recurring,analysis,tracker,interpreter,subconscious,voice,log | 98 |
+
+Drops ai, nightmare, decode; adds subconscious, voice ("voice" capture leads 2026 dream-journal listings), log ("dream log"). No word repeats the name ("DreamPattern: Dream Journal") or subtitle ("Dream Interpretation & Meaning"). Read the effect two weeks after it goes live.
