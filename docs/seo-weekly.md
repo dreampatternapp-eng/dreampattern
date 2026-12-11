@@ -25,7 +25,7 @@ Rob asked on 2026-11-02 for one search-focused page a week on each app's website
 4. ~~Recurring dreams: why they happen and what to do (recurring dreams)~~ 2026-11-20
 5. ~~**symbol** Dreaming of being shot (dream of being shot)~~ 2026-11-27
 6. ~~Lucid dreaming for beginners (how to lucid dream)~~ 2026-12-04 (/dreams/how-to-lucid-dream)
-7. **symbol** Dreaming of your partner leaving you (dream partner leaves me)
+7. ~~**symbol** Dreaming of your partner leaving you (dream partner leaves me)~~ 2026-12-11 (/dreams/partner-leaving)
 8. Why do I dream about my ex? (why do I dream about my ex) — links to /dreams/ex-partner
 9. **symbol** Dreaming of a school or classroom (dream about school)
 10. What do nightmares mean? (nightmare meaning) — reflective, refer to a doctor for frequent nightmares

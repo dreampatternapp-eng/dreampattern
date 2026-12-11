@@ -227,7 +227,7 @@
       "Does anything in your life right now feel like that relationship did?",
       "What do you miss, or not miss, about who you were then?"
     ],
-    "related": ["cheating", "wedding", "house"]
+    "related": ["cheating", "wedding", "house", "partner-leaving"]
   },
   {
     "slug": "pregnancy",
@@ -436,7 +436,7 @@
       "Who was the other person, and what do they represent to you?",
       "Is an old hurt resurfacing?"
     ],
-    "related": ["ex-partner", "wedding", "naked-in-public"]
+    "related": ["ex-partner", "wedding", "naked-in-public", "partner-leaving"]
   },
   {
     "slug": "baby",
@@ -474,7 +474,7 @@
       "What commitment is on your mind?",
       "Did the day go to plan?"
     ],
-    "related": ["ex-partner", "pregnancy", "cheating"]
+    "related": ["ex-partner", "pregnancy", "cheating", "partner-leaving"]
   },
   {
     "slug": "dead-loved-one",
@@ -515,5 +515,26 @@
       "Where in your life do you feel exposed, or as if you have nowhere to hide?"
     ],
     "related": ["being-chased", "cant-run", "death"]
+  },
+  {
+    "slug": "partner-leaving",
+    "name": "Your partner leaving you",
+    "title": "Dreaming of your partner leaving you",
+    "description": "What it can mean when you dream your partner leaves you or breaks up with you: common themes, questions to reflect on, and related dreams.",
+    "intro": "Waking from a dream where your partner leaves you can feel awful, even when everything between you is fine. Maybe they packed a bag, said it was over, or simply walked away and would not turn around. A dream of your partner leaving you is not a prediction, and it rarely means they want to go. Many people find it reflects their own worries, a time of change, or a need for more closeness, and the feeling you woke with is often the best clue to what it is about.",
+    "themes": [
+      ["Fear of losing someone", "The more someone matters, the more the mind can rehearse losing them. This dream often shows up when a relationship feels precious, new, or a little uncertain."],
+      ["Feeling distant", "Busy weeks, long hours or time apart can leave you feeling less connected. The dream may be pointing to a gap you would like to close."],
+      ["Old hurts resurfacing", "If you have been left before, in love or in a family, a dream like this can echo that earlier experience rather than your current partner."],
+      ["Self-doubt", "Some people dream of being left when they feel unsure of themselves, as if they are not enough or might be found out."],
+      ["Change in the relationship", "Moving in, getting engaged, having a baby or any big shift can stir up the question of what happens next. A departure in a dream can stand for an old way of being together coming to an end."]
+    ],
+    "questions": [
+      "How did you feel when they left: heartbroken, panicked, relieved, or numb?",
+      "Did they give a reason, and does it echo something you worry about when awake?",
+      "Has anything changed between you lately, like less time together or a new stress?",
+      "Does the dream remind you of a past relationship or an earlier time you felt left behind?"
+    ],
+    "related": ["cheating", "ex-partner", "wedding", "lost"]
   }
 ]
