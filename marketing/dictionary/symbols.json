@@ -151,7 +151,7 @@
       "Where do you feel unprepared or on show right now?",
       "Was the feeling shame, panic, or something lighter?"
     ],
-    "related": ["exam", "teeth-falling-out", "late"]
+    "related": ["exam", "teeth-falling-out", "late", "school"]
   },
   {
     "slug": "late",
@@ -170,7 +170,7 @@
       "Do you feel behind in some part of life right now?",
       "What kept getting in the way?"
     ],
-    "related": ["exam", "lost", "car-out-of-control"]
+    "related": ["exam", "lost", "car-out-of-control", "school"]
   },
   {
     "slug": "exam",
@@ -536,5 +536,26 @@
       "Does the dream remind you of a past relationship or an earlier time you felt left behind?"
     ],
     "related": ["cheating", "ex-partner", "wedding", "lost"]
+  },
+  {
+    "slug": "school",
+    "name": "School or a classroom",
+    "title": "Dream about school or a classroom: what it can mean",
+    "description": "What it can mean when you dream about school, an old classroom or teacher, even years after you left: common themes, questions to reflect on, and related dreams.",
+    "intro": "A dream about school can pull you straight back to a place you left long ago: the hallway, your old desk, a teacher calling your name. Some people find themselves lost between classes or unable to open a locker; others sit in a lesson they feel too old for. Dreaming of school is very common for adults, and it is rarely about school itself. Many people find it reflects being tested, learning something new, or old feelings stirred up by what is happening now.",
+    "themes": [
+      ["Being judged or tested", "School is where many of us were first graded and compared. A school dream can show up when you feel watched or measured, at work, in a relationship or by yourself."],
+      ["Learning something new", "A new job, a new role or a skill you are still working out can send the mind back to the classroom, the place it knows best for learning."],
+      ["Old feelings resurfacing", "Friendships, rivalries and awkward moments from those years can echo in a dream when something today feels similar, such as joining a new group or feeling left out."],
+      ["Rules and authority", "Teachers, bells and timetables can stand for the structure around you. The dream may touch on how you feel about the people or rules you answer to now."],
+      ["Unfinished business", "Some people dream of going back because a class was never completed. This can mirror a goal you set aside or a sense that something still needs finishing."]
+    ],
+    "questions": [
+      "What were you doing at school: sitting a lesson, looking for a room, or meeting someone?",
+      "How old did you feel in the dream, and did you belong there?",
+      "Where in your life do you feel tested or like you are still learning the ropes?",
+      "Did a particular teacher or classmate appear, and what do they remind you of?"
+    ],
+    "related": ["exam", "late", "naked-in-public", "lost"]
   }
 ]
